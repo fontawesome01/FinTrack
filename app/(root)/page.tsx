@@ -1,9 +1,8 @@
 import HeaderBox from "@/components/HeaderBox";
 import TotalBalanceBox from "@/components/TotalBalanceBox";
-
-
+import Rightsidebar from "@/components/Rightsidebar";
 const Home = () => {
-    const loggedIn = {firstname : 'Harsh'}
+    const loggedIn = {firstname : 'Harsh',lastname : 'Rajput',email :'harshrajput20030101@gmail.com'};
     return (
         <section className="home">
             <div className="home-content">
@@ -21,6 +20,11 @@ const Home = () => {
                     />
                 </header>
             </div>
+            <Rightsidebar
+            user={loggedIn}
+            transaction={[]}
+            banks={[{},{}]}
+            />
         </section>
     )
 }
